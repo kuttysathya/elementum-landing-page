@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Gerbil";
+  src: url("./assets/fonts/Gerbil.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  @apply font-sans text-gray-900 antialiased;
+}
